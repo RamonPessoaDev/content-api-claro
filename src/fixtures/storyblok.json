@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "id": 101,
+      "uuid": "f3f8f9f0-1111-2222-3333-444444444444",
+      "slug": "home",
+      "name": "Página Inicial",
+      "content": {
+        "_uid": "9a2b1c00-aaaa-bbbb-cccc-ddddeeeeffff",
+        "component": "page",
+        "hero": {
+          "_uid": "hero-1111-2222",
+          "component": "hero",
+          "title": "Bem-vindo à Plataforma",
+          "subtitle": "Sua experiência começa aqui",
+          "image": "/img/hero-home.jpg"
+        },
+        "body": [
+          {
+            "_uid": "fa-fea-0001",
+            "component": "featured_articles",
+            "headline": "Destaques",
+            "articles": [
+              "a1a1a1a1-aaaa-bbbb-cccc-111111111111",
+              "b2b2b2b2-bbbb-cccc-dddd-222222222222"
+            ]
+          },
+          {
+            "_uid": "grid-0002",
+            "component": "grid",
+            "title": "Serviços",
+            "items": ["Serviço A", "Serviço B", "Serviço C"]
+          }
+        ]
+      }
+    },
+    {
+      "id": 201,
+      "uuid": "a1a1a1a1-aaaa-bbbb-cccc-111111111111",
+      "slug": "article-1",
+      "name": "Artigo 1",
+      "content": {
+        "_uid": "art1-uid",
+        "component": "article",
+        "title": "Artigo 1",
+        "body": "Conteúdo detalhado do artigo 1",
+        "image": "/img/article1.jpg"
+      }
+    },
+    {
+      "id": 202,
+      "uuid": "b2b2b2b2-bbbb-cccc-dddd-222222222222",
+      "slug": "article-2",
+      "name": "Artigo 2",
+      "content": {
+        "_uid": "art2-uid",
+        "component": "article",
+        "title": "Artigo 2",
+        "body": "Conteúdo detalhado do artigo 2",
+        "image": "/img/article2.jpg"
+      }
+    }
+  ]
+}
+
